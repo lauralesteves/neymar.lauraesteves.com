@@ -26,6 +26,7 @@ export interface Translations {
   footer: {
     tagline: string;
     madeWith: string;
+    at: string;
   };
   github: {
     ariaLabel: string;
@@ -54,6 +55,7 @@ const pt: Translations = {
   footer: {
     tagline: 'Mais um site de extrema utilidade pública',
     madeWith: 'Feito com ❤️ e ☕️ por',
+    at: 'na',
   },
   github: {
     ariaLabel: 'Ver código-fonte no GitHub',
@@ -85,6 +87,7 @@ const en: Translations = {
   footer: {
     tagline: 'Yet another website of extreme public utility',
     madeWith: 'Made with ❤️ and ☕️ by',
+    at: 'at',
   },
   github: {
     ariaLabel: 'View source on GitHub',
@@ -116,6 +119,7 @@ const es: Translations = {
   footer: {
     tagline: 'Otro sitio web de extrema utilidad pública',
     madeWith: 'Hecho con ❤️ y ☕️ por',
+    at: 'en',
   },
   github: {
     ariaLabel: 'Ver código fuente en GitHub',
