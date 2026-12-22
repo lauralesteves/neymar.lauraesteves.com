@@ -19,6 +19,15 @@ export function Footer() {
           rel="noreferrer"
         >
           Laura Esteves
+        </a>{' '}
+        {t.footer.at}{' '}
+        <a
+          href="https://enkicode.com.br"
+          target="_blank"
+          className="font-bold hover:opacity-80 transition-opacity"
+          rel="noreferrer"
+        >
+          Enkicode
         </a>
       </p>
     </footer>
